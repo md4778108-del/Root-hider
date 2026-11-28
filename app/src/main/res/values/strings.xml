@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">App Hider</string>
+    <string name="no_root_title">Root পাওয়া যায়নি</string>
+    <string name="no_root_msg">এই ফিচার কাজ করার জন্য আপনার ফোন Root করা থাকতে হবে এবং Root permission দিতে হবে।</string>
+</resources>
